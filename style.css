@@ -1,0 +1,134 @@
+header {
+    width: 100%;
+    display: flex;
+}
+
+.content1 {
+    width: 25%;
+    font-size: 30px;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.conten2 {
+    width: 40%;
+}
+
+.conten2 nav ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 20px;
+}
+
+.conten3 {
+    list-style: none;
+    padding-top: 30px;
+    display: inline-block;
+}
+
+.conten4 {
+    width: 25%;
+}
+
+.conten4 ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 20px;
+}
+
+.conten6 {
+    align-items: center;
+    justify-content: center;
+    display: flex;
+
+}
+
+.conten5 {
+    color: aliceblue;
+    font-size: 30px;
+    background-image: url('img/Gaming-PC.jpg');
+    height: 80vh;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+
+button {
+    width: 100PX;
+}
+
+.conten7 {
+    width: 100%;
+    display: flex;
+}
+.smart-phone{
+    margin-top: 20px;
+    width: 40%;
+    background-image: url('img/bg1.jpg');
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    object-fit: cover;
+    height: 400px;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+.border-style{
+    width: 100%;
+    border: 2px solid white;
+    height: 390px;
+}
+.conten8{
+    display: flex;
+    margin-left: 20px;
+    width:60%;
+    height: 400px;
+    margin-top: 20px;
+}
+.pro-camara{
+    width: 100%;
+    background-image: url("img/vivo.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    object-fit: cover;
+    text-align: center;
+    color: aliceblue;
+     height: 400px;
+     padding: 20px;
+}
+.pro-camara .border-style{
+    width: 100%;
+    background-color: hsla(0, 0%, 0%, 0.358);
+    height: 350px;
+}
+.conten9{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.card{
+    width: 20%;
+    margin: 15px;
+}
+.card img{
+    width: 100%;
+    height: 15vh;   
+}
+.card{
+     width: 20%;
+    margin: 15px;
+}
+.conten10{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+.card{
+    width: 20%;
+    margin: 10px;
+}
+
