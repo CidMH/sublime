@@ -40,6 +40,8 @@ header {
     align-items: center;
     justify-content: center;
     display: flex;
+    margin-left: 20px;
+    margin-right: 20px;
 
 }
 
@@ -54,7 +56,11 @@ header {
     background-repeat: no-repeat;
 
 }
-
+.contenwassupp{ 
+    text-align: center;
+    margin-left: 250px;
+    margin-top: 250px
+}
 button {
     width: 100PX;
 }
@@ -63,7 +69,8 @@ button {
     width: 100%;
     display: flex;
 }
-.smart-phone{
+
+.smart-phone {
     margin-top: 20px;
     width: 40%;
     background-image: url('img/bg1.jpg');
@@ -76,19 +83,22 @@ button {
     color: white;
     padding: 20px;
 }
-.border-style{
+
+.border-style {
     width: 100%;
     border: 2px solid white;
     height: 390px;
 }
-.conten8{
+
+.conten8 {
     display: flex;
     margin-left: 20px;
-    width:60%;
+    width: 60%;
     height: 400px;
     margin-top: 20px;
 }
-.pro-camara{
+
+.pro-camara {
     width: 100%;
     background-image: url("img/vivo.webp");
     background-position: center;
@@ -97,38 +107,177 @@ button {
     object-fit: cover;
     text-align: center;
     color: aliceblue;
-     height: 400px;
-     padding: 20px;
+    height: 400px;
+    padding: 20px;
 }
-.pro-camara .border-style{
+
+.pro-camara .border-style {
     width: 100%;
     background-color: hsla(0, 0%, 0%, 0.358);
     height: 350px;
 }
-.conten9{
+
+.conten9 {
     width: 100%;
     display: flex;
     justify-content: center;
-}
-.card{
-    width: 20%;
-    margin: 15px;
-}
-.card img{
-    width: 100%;
-    height: 15vh;   
-}
-.card{
-     width: 20%;
-    margin: 15px;
-}
-.conten10{
-    width: 100%;
-    display: flex;
-    justify-content: center;
-}
-.card{
-    width: 20%;
-    margin: 10px;
 }
 
+.card {
+    width: 20%;
+    margin: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 15vh;
+}
+
+.card {
+    width: 20%;
+    margin: 15px;
+}
+
+.conten10 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.card1 img {
+    width: 100%;
+    margin: 15px;
+}
+
+.card2 img {
+    width: 100%;
+    margin: 15px;
+}
+
+.card3 img {
+    width: 100%;
+    margin: 15px;
+}
+
+.card4 img {
+    width: 100%;
+    margin: 15px;
+}
+
+.conten11 {
+    width: 100%;
+    background-image: url("img/vivo.webp");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    object-fit: cover;
+    text-align: center;
+    color: aliceblue;
+    height: 400px;
+    padding: 20px;
+    position: relative;
+    font-size: 20px;
+}
+
+.border-style {
+    width: 100%;
+    border: 2px solid rgb(158, 26, 26);
+    height: 390px;
+
+
+}
+
+.conten11 .border-style {
+    width: 30%;
+    border: 2px solid rgb(158, 26, 26);
+    height: 390px;
+    background-color: crimson;
+    position: absolute;
+    right: 5%;
+}
+
+.conten12 {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.conten12 ul li {
+    list-style: none;
+    text-align: center;
+}
+
+.conten1 {
+    width: 33%;
+}
+
+.conten1 ul li i {
+    font-size: 80px;
+}
+
+.line {
+    justify-content: center;
+    display: flex;
+}
+
+.line div {
+    width: 90%;
+}
+
+.conten13 {
+    text-align: center;
+}
+
+.line div {
+    width: 90%;
+}
+
+.Conten14 {
+    text-align: center;
+    font-size: 25px;
+    margin-top: 50px;
+}
+
+.Conten14 a {
+    border: 1px solid rgb(0, 0, 0);
+    padding: 10px 50px 10px 50px;
+}
+
+.Conten14 a {
+    font-size: 25px;
+    color: rgb(0, 0, 0);
+    text-decoration: none;
+}
+
+.Conten14 a:hover {
+    color: rgb(255, 255, 255);
+    background-color: black;
+}
+
+.conten15 {
+    width: 100%;
+    margin-top: 90px;
+    background-image: url("img/ROG.hev.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    color: aliceblue;
+    display: flex;
+    padding: 20px;
+}
+
+.conten h1 {
+    margin-left: 300px;
+    font-size: 30px;
+    padding-top: 50px;
+}
+
+.conten {
+    width: 33%;
+    text-align: center;
+}
+.conten ul li{
+    list-style: none;
+    display: inline-block;
+    padding: 10px;
+}
